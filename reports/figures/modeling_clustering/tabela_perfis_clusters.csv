@@ -1,0 +1,6 @@
+cluster,bebes,%dmh,%ictericia,%anemia,%cmv,%outra,n_patologias_media,internamento_mediana,internamento_media,sat_o2_media,puls_rate_media,perfusion_media,pct_horas_sat_lt90
+0,17,100,53,0,0,0,1.5,10.0,10.4,96.4,142.4,1.2,0.4
+1,6,33,33,0,100,0,1.7,9.0,12.2,96.7,145.0,1.1,0.2
+2,7,57,57,100,0,43,3.0,23.0,23.3,96.2,148.2,1.2,1.9
+3,6,83,50,0,17,100,2.7,15.0,17.3,96.1,141.9,1.2,0.5
+4,11,0,27,0,0,0,0.3,6.0,6.6,96.0,135.0,1.3,0.4

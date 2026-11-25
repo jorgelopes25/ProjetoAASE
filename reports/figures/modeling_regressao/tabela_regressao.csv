@@ -1,0 +1,11 @@
+modelo,MAE,RMSE,melhoria_vs_baseline_%
+Random Forest log,6.43,8.79,8.4
+Gradient Boosting (erro absoluto),6.81,9.02,3.0
+Ridge log (alpha=100),6.9,9.6,1.7
+Random Forest,6.99,8.79,0.4
+Baseline (mediana),7.02,10.0,0.0
+Ridge log (alpha=10),7.08,9.98,-0.9
+Rede neuronal log [8] (alpha=10),7.11,10.17,-1.3
+"Árvore (prof. 3, folha >= 5)",7.18,9.66,-2.3
+Árvore sem limites (demo),8.85,11.43,-26.1
+Rede neuronal log [8] (alpha=1),14.74,47.1,-110.0
