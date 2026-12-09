@@ -1,0 +1,17 @@
+variáveis,algoritmo,dmh,ictericia,anemia,cmv,outra,F1_macro,DMH_1.º_dia
+só registos anteriores,"Rede neuronal [16], alpha=1",0.878,0.815,0.874,0.878,0.868,0.863,0.0
+só registos anteriores,"Rede neuronal [32], alpha=1",0.867,0.831,0.845,0.857,0.897,0.86,0.0
+só registos anteriores,"Rede neuronal [16], alpha=0,3",0.857,0.809,0.889,0.864,0.872,0.858,0.0
+só registos anteriores,"Rede neuronal [8], alpha=0,3",0.827,0.809,0.902,0.859,0.82,0.843,0.0
+só registos anteriores,KNN (k=5),0.853,0.815,0.865,0.831,0.825,0.838,0.0
+sinais + histórico,Extra Trees,0.881,0.83,0.546,0.867,0.92,0.809,0.0
+sinais + histórico,KNN (k=5),0.827,0.784,0.783,0.86,0.778,0.806,0.266
+só registos anteriores,Random Forest,0.881,0.836,0.55,0.817,0.925,0.802,0.0
+só registos anteriores,Árvore de decisão,0.867,0.829,0.571,0.828,0.873,0.794,0.0
+só registos anteriores,Extra Trees,0.889,0.838,0.522,0.795,0.925,0.794,0.0
+sinais + histórico,"Rede neuronal [16], alpha=1",0.863,0.753,0.62,0.84,0.699,0.755,0.329
+sinais + histórico,"Rede neuronal [32], alpha=1",0.852,0.745,0.645,0.78,0.741,0.753,0.38
+sinais + histórico,"Rede neuronal [8], alpha=0,3",0.835,0.726,0.718,0.76,0.678,0.743,0.395
+sinais + histórico,"Rede neuronal [16], alpha=0,3",0.841,0.731,0.61,0.843,0.653,0.735,0.31
+sinais + histórico,Árvore de decisão,0.852,0.778,0.254,0.765,0.835,0.697,0.0
+sinais + histórico,Random Forest,0.874,0.808,0.422,0.118,0.873,0.619,0.0
