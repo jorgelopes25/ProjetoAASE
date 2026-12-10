@@ -1,17 +1,17 @@
 conjunto,modelo,MAE,RMSE
 compacto,Random Forest,6.08,8.33
-compacto,AdaBoost,6.21,8.28
+compacto,AdaBoost,6.17,8.25
 alargado,Extra Trees,6.31,8.82
 base,SVR + 8 variáveis,6.38,8.57
-alargado,Random Forest (1/3 variáveis),6.39,8.97
+alargado,Random Forest (1/3 variáveis),6.4,8.97
 compacto,Random Forest (1/3 variáveis),6.4,8.79
 compacto,Hist Gradient Boosting,6.42,8.74
 compacto,Gradient Boosting,6.43,8.87
 base,Random Forest (1/3 variáveis),6.43,8.77
 base,Random Forest,6.43,8.79
 alargado,Hist Gradient Boosting,6.44,8.66
+alargado,Random Forest,6.45,8.96
 base,KNN + 6 variáveis,6.45,8.54
-alargado,Random Forest,6.46,8.97
 alargado,SVR,6.47,8.75
 base,Extra Trees,6.48,8.86
 alargado,Ridge + 6 variáveis,6.52,8.99
@@ -19,15 +19,15 @@ base,Ridge + 6 variáveis,6.6,9.17
 compacto,Extra Trees,6.62,9.02
 alargado,Gradient Boosting,6.64,8.98
 base,SVR,6.64,9.06
-alargado,AdaBoost,6.64,9.07
+alargado,AdaBoost,6.64,9.08
 alargado,PLS,6.73,9.43
 alargado,Ridge,6.74,9.5
 alargado,Processo gaussiano,6.74,9.51
 alargado,Elastic Net,6.77,9.41
 base,Gradient Boosting,6.81,9.02
+base,AdaBoost,6.82,9.1
 alargado,KNN + 6 variáveis,6.83,8.89
 compacto,Lasso,6.85,9.42
-base,AdaBoost,6.86,9.15
 base,Lasso,6.89,9.53
 alargado,Lasso,6.91,9.6
 compacto,Mediana (quantílica),6.91,9.98

@@ -1,7 +1,13 @@
 modelo,MAE,RMSE,melhoria_vs_baseline_%
-Ensemble (4 modelos),5.95,8.22,15.2
+Ensemble (4 modelos),5.94,8.21,15.4
 Random Forest (compacto),6.08,8.33,13.4
+Random Forest otimizado (compacto),6.1,8.34,13.1
+Random Forest otimizado (alargado),6.4,9.01,8.8
 Random Forest log,6.43,8.79,8.4
+CatBoost log (base),6.49,8.81,7.5
+CatBoost log (compacto),6.56,8.98,6.6
+CatBoost log (alargado),6.6,9.16,6.0
+Stacking (4 modelos + Ridge),6.61,8.45,5.8
 Gradient Boosting (erro absoluto),6.81,9.02,3.0
 Ridge log (alpha=100),6.9,9.6,1.7
 Random Forest,6.99,8.79,0.4

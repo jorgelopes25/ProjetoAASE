@@ -2,3 +2,5 @@ Main/
 dados_limpos/
 figuras/
 .venv/
+catboost_info/
+cache/

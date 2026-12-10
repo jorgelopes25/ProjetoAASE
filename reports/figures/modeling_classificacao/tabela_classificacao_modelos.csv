@@ -1,18 +1,22 @@
 cenario,modelo,F1_macro,precisao,recall,AUC,kappa
-A,Baseline (prevalência),0.225,0.225,0.227,0.501,0.003
-A,Árvore de decisão,0.32,0.259,0.455,0.547,0.075
-A,Regressão logística,0.309,0.253,0.413,0.495,0.054
-A,Random Forest,0.277,0.29,0.275,0.517,0.104
-A,Gradient Boosting,0.291,0.27,0.317,0.512,0.089
-A,Regressão logística L1,0.233,0.373,0.206,0.567,0.079
-A,Extra Trees,0.309,0.297,0.327,0.535,0.124
-A,Rede neuronal,0.297,0.314,0.29,0.541,0.127
-B,Baseline (prevalência),0.225,0.225,0.227,0.501,0.003
-B,Árvore de decisão,0.683,0.619,0.788,0.864,0.607
-B,Regressão logística,0.799,0.757,0.856,0.93,0.739
-B,Random Forest,0.723,0.802,0.697,0.926,0.675
-B,Gradient Boosting,0.699,0.717,0.682,0.892,0.65
-B,Regressão logística L1,0.881,0.921,0.845,0.916,0.844
-B,Extra Trees,0.874,0.881,0.867,0.94,0.83
-B,Rede neuronal,0.795,0.831,0.768,0.913,0.732
+A,Baseline (prevalência),0.205,0.204,0.205,0.488,-0.025
+A,Árvore de decisão,0.318,0.258,0.45,0.542,0.071
+A,Regressão logística,0.304,0.254,0.405,0.488,0.057
+A,Random Forest,0.268,0.275,0.265,0.496,0.091
+A,Gradient Boosting,0.278,0.262,0.298,0.493,0.077
+A,Regressão logística L1,0.225,0.355,0.202,0.51,0.072
+A,Extra Trees,0.3,0.288,0.317,0.516,0.114
+A,Rede neuronal,0.275,0.296,0.265,0.529,0.105
+B,Baseline (prevalência),0.205,0.204,0.205,0.488,-0.025
+B,Árvore de decisão,0.634,0.59,0.705,0.825,0.554
+B,Regressão logística,0.799,0.758,0.853,0.932,0.74
+B,Random Forest,0.709,0.89,0.679,0.92,0.662
+B,Gradient Boosting,0.634,0.687,0.608,0.861,0.584
+B,Regressão logística L1,0.885,0.934,0.842,0.91,0.849
+B,Extra Trees,0.876,0.888,0.865,0.941,0.834
+B,Rede neuronal,0.795,0.842,0.759,0.919,0.734
 B,Persistência (copiar ontem),0.88,0.921,0.842,0.909,0.843
+A,SVM (RBF),0.235,0.259,0.229,0.486,0.075
+A,CatBoost,0.276,0.268,0.286,0.478,0.086
+B,SVM (RBF),0.606,0.919,0.53,0.903,0.553
+B,CatBoost,0.757,0.896,0.713,0.916,0.713
